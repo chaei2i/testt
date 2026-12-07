@@ -1,0 +1,290 @@
+.mainplane {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.gate {
+    position: absolute;
+    width: 7.8vw;
+    height: 9.4vh;
+    left: 28.5vw;
+    top: 38vh;
+}
+
+.subplane {
+    position: absolute;
+    width: 17vw;
+    height: 20.5vh;
+    top: 63.6vh;
+}
+
+.p7 {
+    position: absolute;
+    width: 6.8vw;
+    height: 22vh;
+    left: 17.4vw;
+    top: 62vh;
+}
+
+.truck1 {
+    position: absolute;
+    width: 14.7vw;
+    height: 17.7vh;
+    left: 24.2vw;
+    top: 71.4vh;
+}
+
+.truck2 {
+    position: absolute;
+    width: 19.8vw;
+    height: 12.7vh;
+    left: 60.6vw;
+    top: 63.6vh;
+}
+
+.p0 {
+    position: absolute;
+    width: 9.2vw;
+    height: 37vh;
+    left: 80.4vw;
+    top: 63.6vh;
+}
+
+.p1 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 0.2vw;
+}
+
+.p2 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 13.1vw;
+}
+
+.p3 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 26.0vw;
+}
+
+.p4 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 38.9vw;
+}
+
+.p5 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 51.8vw;
+}
+
+.p6 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 64.7vw;
+}
+
+.p77 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 77.9vw;
+}
+
+.p8 {
+    position: absolute;
+    width: 12.2vw;
+    height: 100vh;
+    left: 89.6vw;
+}
+
+.background {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.f1 {
+    position: absolute;
+    width: 20.9vw;
+    height: 21vh;
+    left: 10vw;
+    top: 69.6vh;
+}
+
+.f2 {
+    position: absolute;
+    width: 20.9vw;
+    height: 21vh;
+    left: 39.6vw;
+    top: 69.6vh;
+}
+
+.f3 {
+    position: absolute;
+    width: 20.9vw;
+    height: 21vh;
+    left:69.3vw;
+    top: 69.6vh;
+}
+
+/* 화면 전체 설정 */
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+.r1 {
+    position: absolute;
+    width: 23.74vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.r2 {
+    position: absolute;
+    left: 23.74vw;
+    width: 76.26vw;
+    height: 79.66vh;
+    object-fit: cover;
+}
+
+.r3 {
+    position: absolute;
+    left: 23.74vw;
+    top: 79.66vh;
+    width: 34.74vw;
+    height: 20.34vh;
+    object-fit: cover;
+}
+
+.r4 {
+    position: absolute;
+    left: 58.48vw;
+    top: 79.66vh;
+    width: 41.52vw;
+    height: 20.34vh;
+    object-fit: cover;
+}
+
+.T1 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.a1 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.a2 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.a3 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.p1, .p2, .p3, .p4, .p5, .p6, .p77, .p8 {
+    transition: transform 0.4s ease;
+}
+
+.p1:hover, .p2:hover, .p3:hover, .p4:hover,
+.p5:hover, .p6:hover, .p77:hover, .p8:hover {
+    transform: scaleX(1.1);
+}
+
+.r1, .r2, .r3, .r4 {
+    transition: transform 0.4s ease;
+}
+
+.r1:hover, .r2:hover, .r3:hover, .r4:hover {
+    transform: scale(1.2);
+}
+
+.n1 {
+    position: absolute;
+    left: 46.5vw;
+    top: 35.3vh;
+    width: 7.1vw;
+    height: 22.4vh;
+}
+
+.n2 {
+    position: absolute;
+    left: 50.4vw;
+    top: 32.6vh;
+    width: 16.4vw;
+    height: 9.5vh;
+}
+
+.n3 {
+    position: absolute;
+    left: 37vw;
+    top: 47.6vh;
+    width: 8.2vw;
+    height: 7.4vh;
+}
+
+.n4 {
+    position: absolute;
+    left: 68vw;
+    top: 8vh;
+    width: 25.6vw;
+    height: 31.8vh;
+}
+
+.n5 {
+    position: absolute;
+    left: 86.7vw;
+    top: 29.1vh;
+    width: 11.8vw;
+    height: 27.9vh;
+}
+
+.n1, .n2, .n3, .n4, .n5 {
+    transition: transform 0.4s ease;
+}
+
+.n1:hover, .n2:hover, .n3:hover, .n4:hover, .n5:hover {
+    transform: scale(1.4);
+}
+
+.b1 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.b2 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.b3 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
+
+.b4 {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+}
